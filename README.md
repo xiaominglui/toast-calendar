@@ -2,7 +2,7 @@
 
 吐司日历是一款原生 Android 待办和日历应用。把想做的事记下来，给重要的事留出时间，做完一件就让一张吐司出炉。
 
-**[查看使用手册（Wiki）](https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)** · [下载 Android APK](https://github.com/xiaominglui/toast-calendar/releases/latest)
+**[访问官网](https://xiaominglui.github.io/toast-calendar/)** · **[查看使用手册（Wiki）](https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)** · [下载 Android APK](https://github.com/xiaominglui/toast-calendar/releases/latest)
 
 <p>
   <img src="docs/screenshots/01-board.png" alt="准备周末野餐的清单和进度" width="250">
