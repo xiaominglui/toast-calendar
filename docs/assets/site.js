@@ -25,13 +25,15 @@ if (workflow && stage && screen && caption) {
     if (!selected || !workflow.contains(selected)) return;
     const view = selected.dataset.screen;
     const preview = previews[view];
-    if (!preview || stage.dataset.stage === view) return;
+    if (!preview) return;
+    const opening = selected.getAttribute('aria-expanded') === 'false';
 
     for (const button of buttons) {
-      const active = button === selected;
+      const active = opening && button === selected;
       button.setAttribute('aria-expanded', String(active));
       document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
     }
+    if (!opening) return;
     stage.dataset.stage = view;
     screen.src = `assets/${view}.webp`;
     screen.alt = preview.alt;
