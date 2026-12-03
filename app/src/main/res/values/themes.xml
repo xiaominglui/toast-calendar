@@ -1,0 +1,30 @@
+<resources>
+    <style name="Theme.ToastCalendar" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#E8590C</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+
+    <style name="Theme.ToastCalendar.Launch" parent="Theme.ToastCalendar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+    <style name="Theme.ToastCalendar.PickerLight" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#C14912</item>
+    </style>
+    <style name="Theme.ToastCalendar.PickerDark" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#FFB68F</item>
+    </style>
+    <style name="Theme.ToastCalendar.PickerToast" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#A04420</item>
+    </style>
+    <style name="Theme.ToastCalendar.PickerPrivate" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#6043AA</item>
+    </style>
+    <style name="Theme.ToastCalendar.PickerPrivateDark" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#D6C3FF</item>
+    </style>
+</resources>

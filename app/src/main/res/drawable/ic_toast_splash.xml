@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Transparent canvas; the toast stays inside Android 12's 192dp safe circle. -->
+    <group android:pivotX="54" android:pivotY="54"
+        android:scaleX="0.84" android:scaleY="0.84" android:translateY="0.42">
+        <path android:fillColor="#E8590C"
+            android:pathData="M27,44C15,35 23,20 40,20L68,20C85,20 93,35 81,44L81,80Q81,87 74,87L34,87Q27,87 27,80Z" />
+        <path android:fillColor="#FFF4F0"
+            android:pathData="M35,43C24,34 33,28 43,28L65,28C75,28 84,34 73,43L73,76Q73,79 70,79L38,79Q35,79 35,76Z" />
+        <path android:strokeColor="#E8590C" android:strokeWidth="4"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M43,53L65,53M43,64L57,64" />
+    </group>
+</vector>
