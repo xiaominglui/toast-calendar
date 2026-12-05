@@ -38,4 +38,4 @@
 
 ## 许可证
 
-项目源码采用 [Apache License 2.0](LICENSE)。第三方库的许可证与署名见 [第三方声明](app/src/main/assets/licenses/NOTICE-kyant.txt)。
+项目源码采用 [MIT License](LICENSE)。第三方库的许可证与署名见 [第三方声明](app/src/main/assets/licenses/NOTICE-kyant.txt)。
