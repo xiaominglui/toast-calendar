@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf1">
+  <title>トーストカレンダー · やりたいことに、時間を</title>
+  <meta name="description" content="トーストカレンダーは、予定とタスクをひとつにまとめる Android アプリ。やることを書き留め、時間を確保し、ひとつ終えるたびにトーストが焼き上がります。">
+  <link rel="canonical" href="https://xiaominglui.github.io/toast-calendar/ja/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://xiaominglui.github.io/toast-calendar/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://xiaominglui.github.io/toast-calendar/zh-hant/">
+  <link rel="alternate" hreflang="en" href="https://xiaominglui.github.io/toast-calendar/en/">
+  <link rel="alternate" hreflang="ja" href="https://xiaominglui.github.io/toast-calendar/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://xiaominglui.github.io/toast-calendar/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="トーストカレンダー · やりたいことに、時間を">
+  <meta property="og:description" content="書き留める、時間を決める、完了する。Android 向けのオープンソースのタスクカレンダー。">
+  <meta property="og:url" content="https://xiaominglui.github.io/toast-calendar/ja/">
+  <meta property="og:image" content="https://xiaominglui.github.io/toast-calendar/assets/toast-hero.webp">
+  <link rel="icon" href="../assets/toast-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body data-site-root="../" data-home="false">
+  <a class="skip" href="#main">メインコンテンツへ</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="トーストカレンダーのホーム">
+        <img src="../assets/toast-icon.png" width="40" height="40" alt="">
+        <span>トーストカレンダー<small>Toast Calendar</small></span>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <a class="nav-preview" href="#workflow">使い方</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">利用ガイド（中国語）</a>
+        <a class="nav-source" href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="サイトの言語 · 日本語">日本語</summary>
+        <div class="language-options"><a href="../?lang=zh-Hans" hreflang="zh-Hans" lang="zh-Hans" data-locale="zh-Hans">简体中文</a>
+<a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-locale="zh-Hant">繁體中文</a>
+<a href="../en/" hreflang="en" lang="en" data-locale="en">English</a>
+<a href="../ja/" hreflang="ja" lang="ja" data-locale="ja" aria-current="page">日本語</a></div>
+      </details>
+      <a class="button button-nav" href="#download">ダウンロード</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Android 向けのオープンソースアプリ</p>
+        <h1 id="hero-title">やりたいことに、<br><em>時間を。</em></h1>
+        <p class="hero-intro">やることを書き留め、大切なことに時間を取りましょう。<br class="desktop-break"> ひとつ終えるたびに、トーストが焼き上がります。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">Android APK をダウンロード</a>
+          <a class="button button-outline" href="#workflow">アプリを見る</a>
+        </div>
+        <p class="compatibility">Android 8.0 以降<span aria-hidden="true"> · </span>v1.8.4</p>
+      </div>
+      <div class="hero-scene">
+        <img class="hero-photo" src="../assets/toast-hero.webp" width="1440" height="960" alt="" fetchpriority="high">
+        <figure class="phone hero-phone">
+          <img src="../assets/calendar.webp" width="840" height="1820" alt="カレンダーの日表示。ピクニックの準備、読書、水やりに時間を割り当てています">
+        </figure>
+      </div>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="shell workflow-grid">
+        <div class="workflow-copy">
+          <h2 id="workflow-title">思いついたことを、<br>やり遂げるまで。</h2>
+          <p class="section-intro">週末のピクニックを例に、やることを書き留めて、それぞれに時間を取りましょう。</p>
+          <div class="step-picker" data-workflow>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="true" aria-controls="explain-capture" data-screen="board" data-caption="週末のピクニック · ボード（中国語の画面）" data-alt="ピクニック準備のボード。三つのサブタスクのうち二つが完了しています">やることを書き留める</button></h3>
+              <div id="explain-capture" class="step-description">タイトルだけで受信トレイに追加できます。天気を確認する、買い物リストを作る、果物を買う。準備を分けると次にやることが見えてきます。</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-plan" data-screen="calendar" data-caption="週末のピクニック · カレンダー（中国語の画面）" data-alt="果物の買い物、ピクニックの準備、読書が別々の時間帯に入っています">取り組む時間を決める</button></h3>
+              <div id="explain-plan" class="step-description" hidden>買い物とピクニックをカレンダーに入れましょう。時刻付きのタスクは長押しして移動でき、締め切りは別に設定できます。</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-done" data-screen="done" data-caption="週末のピクニック · 焼き上がり（中国語の画面）" data-alt="三つの準備にチェックが付き、トーストの焼き上がりが表示されています">チェックして焼き上がり</button></h3>
+              <div id="explain-done" class="step-description" hidden>準備がひとつ終わるたびにチェック。三つとも終えたら、ピクニックの準備を完了にして、トーストの焼き上がりを見届けましょう。</div>
+            </div>
+          </div>
+          <noscript><p class="no-script"><a href="https://github.com/xiaominglui/toast-calendar">GitHub でもアプリの画面を確認できます。</a></p></noscript>
+        </div>
+        <figure class="workflow-stage" data-stage="board">
+          <div class="phone demo-phone">
+            <img id="workflow-screen" src="../assets/board.webp" width="840" height="1820" loading="lazy" decoding="async" alt="ピクニック準備のボード。三つのサブタスクのうち二つが完了しています">
+          </div>
+          <figcaption id="workflow-caption" aria-live="polite">週末のピクニック · ボード（中国語の画面）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="rhythm shell" aria-labelledby="rhythm-title">
+      <div class="rhythm-head">
+        <h2 id="rhythm-title">集中できる時間に、<br>大切なことを。</h2>
+        <p class="section-intro">集中しやすい時間と余裕を持ちたい時間を、オーブンの温度で設定します。所要時間と必要な集中力に合わせて、おすすめの時間帯を確認できます。</p>
+      </div>
+      <div class="rhythm-layout">
+        <div class="heat-example" aria-label="一日の温度設定の例">
+          <h3>一日の温度設定の例</h3>
+          <div class="heat-ruler" aria-hidden="true"><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span></div>
+          <div class="heat-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <ul class="heat-legend">
+            <li><span class="warm"></span>集中</li>
+            <li><span class="soft"></span>軽い作業</li>
+            <li><span class="rest"></span>休憩</li>
+          </ul>
+        </div>
+        <div class="rhythm-note">
+          <h3>繰り返しとリマインダー</h3>
+          <p>毎日・毎週・毎月・毎年、または指定した間隔で繰り返せます。締め切りや終了時刻には、リマインダーを複数設定できます。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy" aria-labelledby="privacy-title">
+      <div class="shell privacy-grid">
+        <h2 id="privacy-title">予定は、<br>自分の端末に。</h2>
+        <div class="privacy-copy">
+          <p>普段の利用にアカウントは不要です。タスクは端末に保存され、見られたくないタスクは暗号化された別のスペースに保管できます。機種変更にはバックアップを使えます。</p>
+          <p>大きなタスクを分けたいときは、自分で選んだ AI サービスに接続し、追加したいサブタスクの候補を選べます。</p>
+          <a href="https://github.com/xiaominglui/toast-calendar">GitHub でソースを見る</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="download shell" id="download" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">最初のタスクを<br>書き留めよう。</h2>
+        <p class="section-intro">署名済みの Android インストーラーをダウンロードし、四つのステップで使い方を試しましょう。</p>
+        <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">Android APK をダウンロード</a>
+        <p class="compatibility">v1.8.4<span aria-hidden="true"> · </span>Android 8.0 以降<span aria-hidden="true"> · </span><a href="https://github.com/xiaominglui/toast-calendar/releases/tag/v1.8.4">リリースノート</a></p>
+      </div>
+      <div class="faq" aria-label="ダウンロードに関するよくある質問">
+        <details><summary>APK はどうインストールしますか？</summary><p>Android 端末でダウンロードしたファイルを開き、画面の指示に従ってください。ブラウザやファイル管理アプリからのインストールを許可するよう求められる場合があります。</p></details>
+        <details><summary>以前のバージョンから更新できますか？</summary><p>同じ署名の APK なら上書きで更新できます。機種変更時は旧端末の「その他のオプション → 設定 → エクスポートとインポート」でバックアップを保存し、新しい端末でインポートしてください。</p></details>
+        <details><summary>リマインダーが届かないときは？</summary><p>「その他のオプション → 設定 → リマインダーと通知」で通知と指定時刻の設定を確認し、テスト通知を送信してください。</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="./"><img src="../assets/toast-icon.png" width="36" height="36" alt=""><span>トーストカレンダー<small>Toast Calendar</small></span></a>
+      <nav aria-label="フッターナビゲーション">
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">利用ガイド（中国語）</a>
+        <a href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/blob/main/LICENSE">Apache-2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

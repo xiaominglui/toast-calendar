@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,22 +7,27 @@
   <title>吐司日历 · 把想做的事，排进生活里</title>
   <meta name="description" content="吐司日历是一款原生 Android 待办与时间规划应用。随手记下待办，把重要的事排进日历，完成一件就出炉一张吐司。">
   <link rel="canonical" href="https://xiaominglui.github.io/toast-calendar/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://xiaominglui.github.io/toast-calendar/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://xiaominglui.github.io/toast-calendar/zh-hant/">
+  <link rel="alternate" hreflang="en" href="https://xiaominglui.github.io/toast-calendar/en/">
+  <link rel="alternate" hreflang="ja" href="https://xiaominglui.github.io/toast-calendar/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://xiaominglui.github.io/toast-calendar/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="吐司日历 · 把想做的事，排进生活里">
   <meta property="og:description" content="从随手记下到安排时间，再到完成出炉。一款为 Android 打造的开源待办日历。">
   <meta property="og:url" content="https://xiaominglui.github.io/toast-calendar/">
   <meta property="og:image" content="https://xiaominglui.github.io/toast-calendar/assets/toast-hero.webp">
-  <link rel="icon" href="assets/toast-icon.png" type="image/png">
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="icon" href="./assets/toast-icon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
 </head>
-<body>
+<body data-site-root="./" data-home="true">
   <a class="skip" href="#main">跳到正文</a>
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="./" aria-label="吐司日历首页">
-        <img src="assets/toast-icon.png" width="40" height="40" alt="">
+        <img src="./assets/toast-icon.png" width="40" height="40" alt="">
         <span>吐司日历<small>Toast Calendar</small></span>
       </a>
       <nav aria-label="主导航">
@@ -30,6 +35,13 @@
         <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">使用手册</a>
         <a class="nav-source" href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
       </nav>
+      <details class="languages">
+        <summary aria-label="网站语言 · 简体中文">简体中文</summary>
+        <div class="language-options"><a href="./?lang=zh-Hans" hreflang="zh-Hans" lang="zh-Hans" data-locale="zh-Hans" aria-current="page">简体中文</a>
+<a href="./zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-locale="zh-Hant">繁體中文</a>
+<a href="./en/" hreflang="en" lang="en" data-locale="en">English</a>
+<a href="./ja/" hreflang="ja" lang="ja" data-locale="ja">日本語</a></div>
+      </details>
       <a class="button button-nav" href="#download">下载</a>
     </div>
   </header>
@@ -39,7 +51,7 @@
       <div class="hero-copy">
         <p class="eyebrow">开源 Android 待办日历</p>
         <h1 id="hero-title">把想做的事，<br><em>排进生活里。</em></h1>
-        <p class="hero-intro">随手记下待办，给重要的事留出时间。<br class="desktop-break">做完一件，就让一张吐司出炉。</p>
+        <p class="hero-intro">随手记下待办，给重要的事留出时间。<br class="desktop-break"> 做完一件，就让一张吐司出炉。</p>
         <div class="hero-actions">
           <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">下载 Android APK</a>
           <a class="button button-outline" href="#workflow">预览应用</a>
@@ -47,9 +59,9 @@
         <p class="compatibility">Android 8.0 及以上<span aria-hidden="true"> · </span>v1.8.4</p>
       </div>
       <div class="hero-scene">
-        <img class="hero-photo" src="assets/toast-hero.webp" width="1440" height="960" alt="" fetchpriority="high">
+        <img class="hero-photo" src="./assets/toast-hero.webp" width="1440" height="960" alt="" fetchpriority="high">
         <figure class="phone hero-phone">
-          <img src="assets/calendar.webp" width="840" height="1820" alt="吐司日历的日视图，准备野餐、阅读和浇花分别排在具体时段">
+          <img src="./assets/calendar.webp" width="840" height="1820" alt="吐司日历的日视图，准备野餐、阅读和浇花分别排在具体时段">
         </figure>
       </div>
     </section>
@@ -61,23 +73,23 @@
           <p class="section-intro">拿周末野餐试试。先把要做的事记下来，再给每一步留出时间。</p>
           <div class="step-picker" data-workflow>
             <div class="step" data-step>
-              <h3><button type="button" aria-expanded="true" aria-controls="explain-capture" data-screen="board">记下想做的事</button></h3>
+              <h3><button type="button" aria-expanded="true" aria-controls="explain-capture" data-screen="board" data-caption="周末野餐示例 · 看板" data-alt="周末野餐的准备清单，三个子订单中已有两项完成">记下想做的事</button></h3>
               <div id="explain-capture" class="step-description">只填标题就能收进收件箱。把「准备周末野餐」拆成查天气、列清单和买水果，下一步做什么一眼就看得见。</div>
             </div>
             <div class="step" data-step>
-              <h3><button type="button" aria-expanded="false" aria-controls="explain-plan" data-screen="calendar">安排什么时候做</button></h3>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-plan" data-screen="calendar" data-caption="周末野餐示例 · 日历" data-alt="买水果、准备野餐和读书安排在不同时段">安排什么时候做</button></h3>
               <div id="explain-plan" class="step-description" hidden>把采购和野餐分别放进日历。需要改期，长按拖动；如果有明确的交付期限，可以单独设置截止日期。</div>
             </div>
             <div class="step" data-step>
-              <h3><button type="button" aria-expanded="false" aria-controls="explain-done" data-screen="done">勾掉，出炉</button></h3>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-done" data-screen="done" data-caption="周末野餐示例 · 出炉" data-alt="三项野餐准备全部勾选，界面显示吐司出炉">勾掉，出炉</button></h3>
               <div id="explain-done" class="step-description" hidden>每做完一个准备项就勾掉一项。三项都完成后，标记野餐订单完成，看到吐司出炉。</div>
             </div>
           </div>
-          <noscript><p class="no-script">也可在<a href="https://github.com/xiaominglui/toast-calendar">项目仓库</a>查看完整界面截图。</p></noscript>
+          <noscript><p class="no-script"><a href="https://github.com/xiaominglui/toast-calendar">也可在项目仓库查看完整界面截图。</a></p></noscript>
         </div>
         <figure class="workflow-stage" data-stage="board">
           <div class="phone demo-phone">
-            <img id="workflow-screen" src="assets/board.webp" width="840" height="1820" loading="lazy" decoding="async" alt="周末野餐的准备清单，三个子订单中已有两项完成">
+            <img id="workflow-screen" src="./assets/board.webp" width="840" height="1820" loading="lazy" decoding="async" alt="周末野餐的准备清单，三个子订单中已有两项完成">
           </div>
           <figcaption id="workflow-caption" aria-live="polite">周末野餐示例 · 看板</figcaption>
         </figure>
@@ -90,7 +102,7 @@
         <p class="section-intro">有些事适合专注的时候做，有些事留到轻松一点的时段。用炉温标出一天的节奏，吐司日历会结合订单的耗时和精力需求推荐时段。</p>
       </div>
       <div class="rhythm-layout">
-        <div class="heat-example" aria-label="炉温安排示例">
+        <div class="heat-example" aria-label="一天的炉温示例">
           <h3>一天的炉温示例</h3>
           <div class="heat-ruler" aria-hidden="true"><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span></div>
           <div class="heat-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -135,7 +147,7 @@
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <a class="brand" href="./"><img src="assets/toast-icon.png" width="36" height="36" alt=""><span>吐司日历<small>Toast Calendar</small></span></a>
+      <a class="brand" href="./"><img src="./assets/toast-icon.png" width="36" height="36" alt=""><span>吐司日历<small>Toast Calendar</small></span></a>
       <nav aria-label="页脚导航">
         <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">使用手册</a>
         <a href="https://github.com/xiaominglui/toast-calendar">GitHub</a>

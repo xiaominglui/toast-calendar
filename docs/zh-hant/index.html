@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf1">
+  <title>吐司日曆 · 把想做的事，排進生活裡</title>
+  <meta name="description" content="吐司日曆是原生 Android 待辦與時間規劃 App。隨手記下待辦，把重要的事排進日曆，完成一件就出爐一張吐司。">
+  <link rel="canonical" href="https://xiaominglui.github.io/toast-calendar/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://xiaominglui.github.io/toast-calendar/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://xiaominglui.github.io/toast-calendar/zh-hant/">
+  <link rel="alternate" hreflang="en" href="https://xiaominglui.github.io/toast-calendar/en/">
+  <link rel="alternate" hreflang="ja" href="https://xiaominglui.github.io/toast-calendar/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://xiaominglui.github.io/toast-calendar/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="吐司日曆 · 把想做的事，排進生活裡">
+  <meta property="og:description" content="從隨手記下到安排時間，再到完成出爐。一款為 Android 打造的開源待辦日曆。">
+  <meta property="og:url" content="https://xiaominglui.github.io/toast-calendar/zh-hant/">
+  <meta property="og:image" content="https://xiaominglui.github.io/toast-calendar/assets/toast-hero.webp">
+  <link rel="icon" href="../assets/toast-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body data-site-root="../" data-home="false">
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="吐司日曆首頁">
+        <img src="../assets/toast-icon.png" width="40" height="40" alt="">
+        <span>吐司日曆<small>Toast Calendar</small></span>
+      </a>
+      <nav aria-label="主選單">
+        <a class="nav-preview" href="#workflow">看看怎麼用</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">使用手冊（簡中）</a>
+        <a class="nav-source" href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="網站語言 · 繁體中文">繁體中文</summary>
+        <div class="language-options"><a href="../?lang=zh-Hans" hreflang="zh-Hans" lang="zh-Hans" data-locale="zh-Hans">简体中文</a>
+<a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-locale="zh-Hant" aria-current="page">繁體中文</a>
+<a href="../en/" hreflang="en" lang="en" data-locale="en">English</a>
+<a href="../ja/" hreflang="ja" lang="ja" data-locale="ja">日本語</a></div>
+      </details>
+      <a class="button button-nav" href="#download">下載</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">開源 Android 待辦日曆</p>
+        <h1 id="hero-title">把想做的事，<br><em>排進生活裡。</em></h1>
+        <p class="hero-intro">隨手記下待辦，為重要的事留出時間。<br class="desktop-break"> 完成一件，就讓一張吐司出爐。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">下載 Android APK</a>
+          <a class="button button-outline" href="#workflow">預覽 App</a>
+        </div>
+        <p class="compatibility">Android 8.0 以上<span aria-hidden="true"> · </span>v1.8.4</p>
+      </div>
+      <div class="hero-scene">
+        <img class="hero-photo" src="../assets/toast-hero.webp" width="1440" height="960" alt="" fetchpriority="high">
+        <figure class="phone hero-phone">
+          <img src="../assets/calendar.webp" width="840" height="1820" alt="吐司日曆的日檢視，野餐準備、閱讀和澆花各有時段">
+        </figure>
+      </div>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="shell workflow-grid">
+        <div class="workflow-copy">
+          <h2 id="workflow-title">從想到，<br>到做到。</h2>
+          <p class="section-intro">以週末野餐為例。先記下要做的事，再為每個步驟安排時間。</p>
+          <div class="step-picker" data-workflow>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="true" aria-controls="explain-capture" data-screen="board" data-caption="週末野餐範例 · 看板（簡中介面）" data-alt="週末野餐的準備清單，三個子訂單已有兩項完成">記下想做的事</button></h3>
+              <div id="explain-capture" class="step-description">只填標題就能存入收件匣。把「準備週末野餐」拆成查天氣、列清單和買水果，就能看清下一步。</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-plan" data-screen="calendar" data-caption="週末野餐範例 · 日曆（簡中介面）" data-alt="買水果、準備野餐和閱讀各有時段">安排什麼時候做</button></h3>
+              <div id="explain-plan" class="step-description" hidden>把採買和野餐分別排進日曆。需要改期就長按拖曳，也能另外設定截止日期。</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-done" data-screen="done" data-caption="週末野餐範例 · 出爐（簡中介面）" data-alt="三項野餐準備都已勾選，畫面顯示吐司出爐">勾選完成，吐司出爐</button></h3>
+              <div id="explain-done" class="step-description" hidden>每做完一項準備就打勾。三項都完成後，將野餐訂單標記為完成，看看吐司出爐。</div>
+            </div>
+          </div>
+          <noscript><p class="no-script"><a href="https://github.com/xiaominglui/toast-calendar">也可在專案儲存庫查看完整介面截圖。</a></p></noscript>
+        </div>
+        <figure class="workflow-stage" data-stage="board">
+          <div class="phone demo-phone">
+            <img id="workflow-screen" src="../assets/board.webp" width="840" height="1820" loading="lazy" decoding="async" alt="週末野餐的準備清單，三個子訂單已有兩項完成">
+          </div>
+          <figcaption id="workflow-caption" aria-live="polite">週末野餐範例 · 看板（簡中介面）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="rhythm shell" aria-labelledby="rhythm-title">
+      <div class="rhythm-head">
+        <h2 id="rhythm-title">依自己的精力，<br>安排一天。</h2>
+        <p class="section-intro">有些事需要專注，有些事可以留到輕鬆的時段。用爐溫標出一天的節奏，吐司日曆會根據訂單的耗時和精力需求建議時段。</p>
+      </div>
+      <div class="rhythm-layout">
+        <div class="heat-example" aria-label="一天的爐溫範例">
+          <h3>一天的爐溫範例</h3>
+          <div class="heat-ruler" aria-hidden="true"><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span></div>
+          <div class="heat-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <ul class="heat-legend">
+            <li><span class="warm"></span>專注</li>
+            <li><span class="soft"></span>輕量</li>
+            <li><span class="rest"></span>休息</li>
+          </ul>
+        </div>
+        <div class="rhythm-note">
+          <h3>常做的事，交給重複與提醒</h3>
+          <p>可按天、週、月、年重複，也可自訂間隔。為截止日期或結束時間加上多個提醒，下一步就不容易忘記。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy" aria-labelledby="privacy-title">
+      <div class="shell privacy-grid">
+        <h2 id="privacy-title">計畫留在<br>自己的裝置上。</h2>
+        <div class="privacy-copy">
+          <p>日常使用無需帳號，訂單保存在裝置上。私密待辦可放進獨立加密的私密空間，換機時可匯出及匯入備份。</p>
+          <p>想拆解大型任務時，可自行連接 AI 服務，選擇要加入的子訂單建議。</p>
+          <a href="https://github.com/xiaominglui/toast-calendar">在 GitHub 查看原始碼</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="download shell" id="download" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">今天就記下<br>第一張吐司。</h2>
+        <p class="section-intro">下載已簽署的 Android 安裝包，開啟後跟著四步引導試用。</p>
+        <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">下載 Android APK</a>
+        <p class="compatibility">v1.8.4<span aria-hidden="true"> · </span>Android 8.0 以上<span aria-hidden="true"> · </span><a href="https://github.com/xiaominglui/toast-calendar/releases/tag/v1.8.4">版本說明</a></p>
+      </div>
+      <div class="faq" aria-label="下載常見問題">
+        <details><summary>如何安裝 APK？</summary><p>在 Android 手機開啟下載的檔案，依系統提示安裝。系統可能要求允許瀏覽器或檔案管理員安裝 App。</p></details>
+        <details><summary>已有舊版本，怎麼升級？</summary><p>使用相同簽章的安裝包可直接更新。換機前請在舊裝置從「更多選項 → 設置 → 匯出與匯入」匯出備份，再在新裝置匯入。</p></details>
+        <details><summary>收不到提醒怎麼辦？</summary><p>開啟「更多選項 → 設置 → 提醒與通知」，檢查通知和準時提醒設定，再傳送測試通知。</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="./"><img src="../assets/toast-icon.png" width="36" height="36" alt=""><span>吐司日曆<small>Toast Calendar</small></span></a>
+      <nav aria-label="頁尾導覽">
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">使用手冊（簡中）</a>
+        <a href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/blob/main/LICENSE">Apache-2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

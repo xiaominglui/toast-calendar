@@ -1,22 +1,49 @@
+const languageMenu = document.querySelector('.languages');
+const languageLinks = [...languageMenu.querySelectorAll('[data-locale]')];
+const locales = new Map(languageLinks.map(link => [link.dataset.locale, link.href]));
+const languageKey = 'toast-calendar-site-language';
+
+function rememberLanguage(locale) {
+  try { localStorage.setItem(languageKey, locale); } catch {}
+}
+
+function matchBrowserLanguage(tag) {
+  const parts = tag.toLowerCase().split('-');
+  if (parts[0] === 'zh') {
+    if (parts.includes('hant')) return 'zh-Hant';
+    if (parts.includes('hans')) return 'zh-Hans';
+    return parts.some(part => ['tw', 'hk', 'mo'].includes(part)) ? 'zh-Hant' : 'zh-Hans';
+  }
+  return locales.has(parts[0]) ? parts[0] : null;
+}
+
+for (const link of languageLinks) {
+  link.addEventListener('click', () => rememberLanguage(link.dataset.locale));
+}
+
+languageMenu.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && languageMenu.open) {
+    languageMenu.open = false;
+    languageMenu.querySelector('summary').focus();
+  }
+});
+
+if (document.body.dataset.home === 'true') {
+  const requested = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem(languageKey); } catch {}
+  const language = [requested, saved, ...navigator.languages.map(matchBrowserLanguage)]
+    .find(locale => locales.has(locale));
+  if (locales.has(requested)) rememberLanguage(requested);
+  if (language && language !== document.documentElement.lang) {
+    location.replace(locales.get(language) + location.hash);
+  }
+}
+
 const workflow = document.querySelector('[data-workflow]');
 const stage = document.querySelector('.workflow-stage');
 const screen = document.querySelector('#workflow-screen');
 const caption = document.querySelector('#workflow-caption');
-
-const previews = {
-  board: {
-    caption: '周末野餐示例 · 看板',
-    alt: '周末野餐的准备清单，三个子订单中已有两项完成',
-  },
-  calendar: {
-    caption: '周末野餐示例 · 日历',
-    alt: '日历中买水果、准备周末野餐和读书分别安排在不同时间段',
-  },
-  done: {
-    caption: '周末野餐示例 · 出炉',
-    alt: '周末野餐的三个子订单全部勾选，屏幕上显示吐司出炉',
-  },
-};
 
 if (workflow && stage && screen && caption) {
   const buttons = Array.from(workflow.querySelectorAll('button[data-screen]'));
@@ -24,8 +51,6 @@ if (workflow && stage && screen && caption) {
     const selected = event.target.closest('button[data-screen]');
     if (!selected || !workflow.contains(selected)) return;
     const view = selected.dataset.screen;
-    const preview = previews[view];
-    if (!preview) return;
     const opening = selected.getAttribute('aria-expanded') === 'false';
 
     for (const button of buttons) {
@@ -35,8 +60,8 @@ if (workflow && stage && screen && caption) {
     }
     if (!opening) return;
     stage.dataset.stage = view;
-    screen.src = `assets/${view}.webp`;
-    screen.alt = preview.alt;
-    caption.textContent = preview.caption;
+    screen.src = `${document.body.dataset.siteRoot}assets/${view}.webp`;
+    screen.alt = selected.dataset.alt;
+    caption.textContent = selected.dataset.caption;
   });
 }

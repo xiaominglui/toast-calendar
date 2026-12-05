@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="{{locale}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+{{alternates}}
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{ogLocale}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{social}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="https://xiaominglui.github.io/toast-calendar/assets/toast-hero.webp">
+  <link rel="icon" href="{{root}}assets/toast-icon.png" type="image/png">
+  <link rel="stylesheet" href="{{root}}assets/site.css">
+  <script src="{{root}}assets/site.js" defer></script>
+</head>
+<body data-site-root="{{root}}" data-home="{{homePage}}">
+  <a class="skip" href="#main">{{skip}}</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="{{home}}">
+        <img src="{{root}}assets/toast-icon.png" width="40" height="40" alt="">
+        <span>{{brand}}{{brandSubtitle}}</span>
+      </a>
+      <nav aria-label="{{mainNav}}">
+        <a class="nav-preview" href="#workflow">{{previewNav}}</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">{{manual}}</a>
+        <a class="nav-source" href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="{{language}} · {{activeLanguage}}">{{activeLanguage}}</summary>
+        <div class="language-options">{{languageLinks}}</div>
+      </details>
+      <a class="button button-nav" href="#download">{{download}}</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">{{eyebrow}}</p>
+        <h1 id="hero-title">{{hero1}}<br><em>{{hero2}}</em></h1>
+        <p class="hero-intro">{{intro1}}<br class="desktop-break"> {{intro2}}</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">{{apk}}</a>
+          <a class="button button-outline" href="#workflow">{{preview}}</a>
+        </div>
+        <p class="compatibility">{{compat}}<span aria-hidden="true"> · </span>v1.8.4</p>
+      </div>
+      <div class="hero-scene">
+        <img class="hero-photo" src="{{root}}assets/toast-hero.webp" width="1440" height="960" alt="" fetchpriority="high">
+        <figure class="phone hero-phone">
+          <img src="{{root}}assets/calendar.webp" width="840" height="1820" alt="{{heroAlt}}">
+        </figure>
+      </div>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="shell workflow-grid">
+        <div class="workflow-copy">
+          <h2 id="workflow-title">{{work1}}<br>{{work2}}</h2>
+          <p class="section-intro">{{workIntro}}</p>
+          <div class="step-picker" data-workflow>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="true" aria-controls="explain-capture" data-screen="board" data-caption="{{boardCaption}}" data-alt="{{boardAlt}}">{{capture}}</button></h3>
+              <div id="explain-capture" class="step-description">{{captureBody}}</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-plan" data-screen="calendar" data-caption="{{planCaption}}" data-alt="{{planAlt}}">{{plan}}</button></h3>
+              <div id="explain-plan" class="step-description" hidden>{{planBody}}</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-done" data-screen="done" data-caption="{{doneCaption}}" data-alt="{{doneAlt}}">{{done}}</button></h3>
+              <div id="explain-done" class="step-description" hidden>{{doneBody}}</div>
+            </div>
+          </div>
+          <noscript><p class="no-script"><a href="https://github.com/xiaominglui/toast-calendar">{{noScript}}</a></p></noscript>
+        </div>
+        <figure class="workflow-stage" data-stage="board">
+          <div class="phone demo-phone">
+            <img id="workflow-screen" src="{{root}}assets/board.webp" width="840" height="1820" loading="lazy" decoding="async" alt="{{boardAlt}}">
+          </div>
+          <figcaption id="workflow-caption" aria-live="polite">{{boardCaption}}</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="rhythm shell" aria-labelledby="rhythm-title">
+      <div class="rhythm-head">
+        <h2 id="rhythm-title">{{rhythm1}}<br>{{rhythm2}}</h2>
+        <p class="section-intro">{{rhythmBody}}</p>
+      </div>
+      <div class="rhythm-layout">
+        <div class="heat-example" aria-label="{{heat}}">
+          <h3>{{heat}}</h3>
+          <div class="heat-ruler" aria-hidden="true"><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span></div>
+          <div class="heat-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <ul class="heat-legend">
+            <li><span class="warm"></span>{{focus}}</li>
+            <li><span class="soft"></span>{{light}}</li>
+            <li><span class="rest"></span>{{rest}}</li>
+          </ul>
+        </div>
+        <div class="rhythm-note">
+          <h3>{{repeat}}</h3>
+          <p>{{repeatBody}}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy" aria-labelledby="privacy-title">
+      <div class="shell privacy-grid">
+        <h2 id="privacy-title">{{privacy1}}<br>{{privacy2}}</h2>
+        <div class="privacy-copy">
+          <p>{{privacyBody}}</p>
+          <p>{{ai}}</p>
+          <a href="https://github.com/xiaominglui/toast-calendar">{{source}}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="download shell" id="download" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">{{download1}}<br>{{download2}}</h2>
+        <p class="section-intro">{{downloadBody}}</p>
+        <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">{{apk}}</a>
+        <p class="compatibility">v1.8.4<span aria-hidden="true"> · </span>{{compat}}<span aria-hidden="true"> · </span><a href="https://github.com/xiaominglui/toast-calendar/releases/tag/v1.8.4">{{notes}}</a></p>
+      </div>
+      <div class="faq" aria-label="{{faq}}">
+        <details><summary>{{install}}</summary><p>{{installBody}}</p></details>
+        <details><summary>{{upgrade}}</summary><p>{{upgradeBody}}</p></details>
+        <details><summary>{{reminders}}</summary><p>{{remindersBody}}</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="./"><img src="{{root}}assets/toast-icon.png" width="36" height="36" alt=""><span>{{brand}}{{brandSubtitle}}</span></a>
+      <nav aria-label="{{footerNav}}">
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">{{manual}}</a>
+        <a href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/blob/main/LICENSE">Apache-2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

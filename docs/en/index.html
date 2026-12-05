@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf1">
+  <title>Toast Calendar · Make time for what matters</title>
+  <meta name="description" content="Toast Calendar is a native Android app for tasks and time planning. Capture a task, give it a time slot, and watch your toast pop up when it’s done.">
+  <link rel="canonical" href="https://xiaominglui.github.io/toast-calendar/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://xiaominglui.github.io/toast-calendar/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://xiaominglui.github.io/toast-calendar/zh-hant/">
+  <link rel="alternate" hreflang="en" href="https://xiaominglui.github.io/toast-calendar/en/">
+  <link rel="alternate" hreflang="ja" href="https://xiaominglui.github.io/toast-calendar/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://xiaominglui.github.io/toast-calendar/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Toast Calendar · Make time for what matters">
+  <meta property="og:description" content="An open-source Android task calendar. Capture it, make time, and watch your toast pop up.">
+  <meta property="og:url" content="https://xiaominglui.github.io/toast-calendar/en/">
+  <meta property="og:image" content="https://xiaominglui.github.io/toast-calendar/assets/toast-hero.webp">
+  <link rel="icon" href="../assets/toast-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body data-site-root="../" data-home="false">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Toast Calendar home">
+        <img src="../assets/toast-icon.png" width="40" height="40" alt="">
+        <span>Toast Calendar</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="nav-preview" href="#workflow">See how it works</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">User guide (Chinese)</a>
+        <a class="nav-source" href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+      </nav>
+      <details class="languages">
+        <summary aria-label="Site language · English">English</summary>
+        <div class="language-options"><a href="../?lang=zh-Hans" hreflang="zh-Hans" lang="zh-Hans" data-locale="zh-Hans">简体中文</a>
+<a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-locale="zh-Hant">繁體中文</a>
+<a href="../en/" hreflang="en" lang="en" data-locale="en" aria-current="page">English</a>
+<a href="../ja/" hreflang="ja" lang="ja" data-locale="ja">日本語</a></div>
+      </details>
+      <a class="button button-nav" href="#download">Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source Android task calendar</p>
+        <h1 id="hero-title">Make time for<br><em>what matters.</em></h1>
+        <p class="hero-intro">Jot down what you need to do. Give it a place in your day.<br class="desktop-break"> Finish a task and watch your toast pop up.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">Download Android APK</a>
+          <a class="button button-outline" href="#workflow">Preview the app</a>
+        </div>
+        <p class="compatibility">Android 8.0 and up<span aria-hidden="true"> · </span>v1.8.4</p>
+      </div>
+      <div class="hero-scene">
+        <img class="hero-photo" src="../assets/toast-hero.webp" width="1440" height="960" alt="" fetchpriority="high">
+        <figure class="phone hero-phone">
+          <img src="../assets/calendar.webp" width="840" height="1820" alt="Toast Calendar day view with time slots for picnic prep, reading, and watering plants">
+        </figure>
+      </div>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="shell workflow-grid">
+        <div class="workflow-copy">
+          <h2 id="workflow-title">From a thought<br>to done.</h2>
+          <p class="section-intro">Planning a weekend picnic? Capture what needs doing, then make time for each step.</p>
+          <div class="step-picker" data-workflow>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="true" aria-controls="explain-capture" data-screen="board" data-caption="Weekend picnic · Board (Chinese UI)" data-alt="Picnic prep board with two of three subtasks checked off">Capture what needs doing</button></h3>
+              <div id="explain-capture" class="step-description">A title is enough to add a task to your inbox. Break picnic prep into checking the weather, making a list, and buying fruit so you can see what’s next.</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-plan" data-screen="calendar" data-caption="Weekend picnic · Calendar (Chinese UI)" data-alt="Buying fruit, preparing for the picnic, and reading are scheduled at different times">Make time for it</button></h3>
+              <div id="explain-plan" class="step-description" hidden>Put shopping and the picnic on the calendar. Touch and hold to move a timed task, or set a separate deadline for when it needs to be done.</div>
+            </div>
+            <div class="step" data-step>
+              <h3><button type="button" aria-expanded="false" aria-controls="explain-done" data-screen="done" data-caption="Weekend picnic · Done (Chinese UI)" data-alt="All three picnic prep steps are checked off and a toast celebration is visible">Check it off</button></h3>
+              <div id="explain-done" class="step-description" hidden>Check off each step as you finish it. Once all three are done, mark picnic prep complete and watch your toast pop up.</div>
+            </div>
+          </div>
+          <noscript><p class="no-script"><a href="https://github.com/xiaominglui/toast-calendar">See more app screenshots on GitHub.</a></p></noscript>
+        </div>
+        <figure class="workflow-stage" data-stage="board">
+          <div class="phone demo-phone">
+            <img id="workflow-screen" src="../assets/board.webp" width="840" height="1820" loading="lazy" decoding="async" alt="Picnic prep board with two of three subtasks checked off">
+          </div>
+          <figcaption id="workflow-caption" aria-live="polite">Weekend picnic · Board (Chinese UI)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="rhythm shell" aria-labelledby="rhythm-title">
+      <div class="rhythm-head">
+        <h2 id="rhythm-title">Plan around<br>your energy.</h2>
+        <p class="section-intro">Mark when you can focus and when you need an easier pace. Toast Calendar uses your oven heat, the task length, and the energy it needs to suggest a time slot.</p>
+      </div>
+      <div class="rhythm-layout">
+        <div class="heat-example" aria-label="Example energy schedule">
+          <h3>Example energy schedule</h3>
+          <div class="heat-ruler" aria-hidden="true"><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span></div>
+          <div class="heat-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <ul class="heat-legend">
+            <li><span class="warm"></span>Focus</li>
+            <li><span class="soft"></span>Light work</li>
+            <li><span class="rest"></span>Rest</li>
+          </ul>
+        </div>
+        <div class="rhythm-note">
+          <h3>Repeat tasks and set reminders</h3>
+          <p>Repeat daily, weekly, monthly, yearly, or on a custom schedule. Add multiple reminders for a deadline or end time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy" aria-labelledby="privacy-title">
+      <div class="shell privacy-grid">
+        <h2 id="privacy-title">Keep plans on<br>your device.</h2>
+        <div class="privacy-copy">
+          <p>Everyday use requires no account. Tasks stay on your device. Keep sensitive tasks in a separate encrypted private space and export a backup when you switch phones.</p>
+          <p>For help breaking down a big task, connect an AI service of your choice and select the suggested subtasks you want to add.</p>
+          <a href="https://github.com/xiaominglui/toast-calendar">View source on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="download shell" id="download" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">Capture your<br>first task.</h2>
+        <p class="section-intro">Download the signed Android installer, then follow the four-step guide to get started.</p>
+        <a class="button button-primary" href="https://github.com/xiaominglui/toast-calendar/releases/download/v1.8.4/ToastCalendar-1.8.4.apk">Download Android APK</a>
+        <p class="compatibility">v1.8.4<span aria-hidden="true"> · </span>Android 8.0 and up<span aria-hidden="true"> · </span><a href="https://github.com/xiaominglui/toast-calendar/releases/tag/v1.8.4">Release notes</a></p>
+      </div>
+      <div class="faq" aria-label="Download FAQ">
+        <details><summary>How do I install the APK?</summary><p>Open the downloaded file on your Android phone and follow the prompts. You may need to allow your browser or file manager to install apps.</p></details>
+        <details><summary>How do I update an older version?</summary><p>Install an APK with the same signature to update in place. If you’re switching phones, use More → Settings → Export and import to export a backup, then import it on the new device.</p></details>
+        <details><summary>What if a reminder doesn’t arrive?</summary><p>Open More → Settings → Reminders and notifications. Check notification and exact reminder settings, then send a test notification.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="./"><img src="../assets/toast-icon.png" width="36" height="36" alt=""><span>Toast Calendar</span></a>
+      <nav aria-label="Footer navigation">
+        <a href="https://github.com/xiaominglui/toast-calendar/wiki/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C">User guide (Chinese)</a>
+        <a href="https://github.com/xiaominglui/toast-calendar">GitHub</a>
+        <a href="https://github.com/xiaominglui/toast-calendar/blob/main/LICENSE">Apache-2.0</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

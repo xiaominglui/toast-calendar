@@ -1,0 +1,62 @@
+title	吐司日历 · 把想做的事，排进生活里	吐司日曆 · 把想做的事，排進生活裡	Toast Calendar · Make time for what matters	トーストカレンダー · やりたいことに、時間を
+description	吐司日历是一款原生 Android 待办与时间规划应用。随手记下待办，把重要的事排进日历，完成一件就出炉一张吐司。	吐司日曆是原生 Android 待辦與時間規劃 App。隨手記下待辦，把重要的事排進日曆，完成一件就出爐一張吐司。	Toast Calendar is a native Android app for tasks and time planning. Capture a task, give it a time slot, and watch your toast pop up when it’s done.	トーストカレンダーは、予定とタスクをひとつにまとめる Android アプリ。やることを書き留め、時間を確保し、ひとつ終えるたびにトーストが焼き上がります。
+social	从随手记下到安排时间，再到完成出炉。一款为 Android 打造的开源待办日历。	從隨手記下到安排時間，再到完成出爐。一款為 Android 打造的開源待辦日曆。	An open-source Android task calendar. Capture it, make time, and watch your toast pop up.	書き留める、時間を決める、完了する。Android 向けのオープンソースのタスクカレンダー。
+skip	跳到正文	跳至主要內容	Skip to content	メインコンテンツへ
+brand	吐司日历	吐司日曆	Toast Calendar	トーストカレンダー
+home	吐司日历首页	吐司日曆首頁	Toast Calendar home	トーストカレンダーのホーム
+mainNav	主导航	主選單	Main navigation	メインナビゲーション
+previewNav	看看怎么用	看看怎麼用	See how it works	使い方
+manual	使用手册	使用手冊（簡中）	User guide (Chinese)	利用ガイド（中国語）
+download	下载	下載	Download	ダウンロード
+eyebrow	开源 Android 待办日历	開源 Android 待辦日曆	Open-source Android task calendar	Android 向けのオープンソースアプリ
+hero1	把想做的事，	把想做的事，	Make time for	やりたいことに、
+hero2	排进生活里。	排進生活裡。	what matters.	時間を。
+intro1	随手记下待办，给重要的事留出时间。	隨手記下待辦，為重要的事留出時間。	Jot down what you need to do. Give it a place in your day.	やることを書き留め、大切なことに時間を取りましょう。
+intro2	做完一件，就让一张吐司出炉。	完成一件，就讓一張吐司出爐。	Finish a task and watch your toast pop up.	ひとつ終えるたびに、トーストが焼き上がります。
+apk	下载 Android APK	下載 Android APK	Download Android APK	Android APK をダウンロード
+preview	预览应用	預覽 App	Preview the app	アプリを見る
+compat	Android 8.0 及以上	Android 8.0 以上	Android 8.0 and up	Android 8.0 以降
+heroAlt	吐司日历的日视图，准备野餐、阅读和浇花分别排在具体时段	吐司日曆的日檢視，野餐準備、閱讀和澆花各有時段	Toast Calendar day view with time slots for picnic prep, reading, and watering plants	カレンダーの日表示。ピクニックの準備、読書、水やりに時間を割り当てています
+work1	从想到，	從想到，	From a thought	思いついたことを、
+work2	到做到。	到做到。	to done.	やり遂げるまで。
+workIntro	拿周末野餐试试。先把要做的事记下来，再给每一步留出时间。	以週末野餐為例。先記下要做的事，再為每個步驟安排時間。	Planning a weekend picnic? Capture what needs doing, then make time for each step.	週末のピクニックを例に、やることを書き留めて、それぞれに時間を取りましょう。
+capture	记下想做的事	記下想做的事	Capture what needs doing	やることを書き留める
+captureBody	只填标题就能收进收件箱。把「准备周末野餐」拆成查天气、列清单和买水果，下一步做什么一眼就看得见。	只填標題就能存入收件匣。把「準備週末野餐」拆成查天氣、列清單和買水果，就能看清下一步。	A title is enough to add a task to your inbox. Break picnic prep into checking the weather, making a list, and buying fruit so you can see what’s next.	タイトルだけで受信トレイに追加できます。天気を確認する、買い物リストを作る、果物を買う。準備を分けると次にやることが見えてきます。
+plan	安排什么时候做	安排什麼時候做	Make time for it	取り組む時間を決める
+planBody	把采购和野餐分别放进日历。需要改期，长按拖动；如果有明确的交付期限，可以单独设置截止日期。	把採買和野餐分別排進日曆。需要改期就長按拖曳，也能另外設定截止日期。	Put shopping and the picnic on the calendar. Touch and hold to move a timed task, or set a separate deadline for when it needs to be done.	買い物とピクニックをカレンダーに入れましょう。時刻付きのタスクは長押しして移動でき、締め切りは別に設定できます。
+done	勾掉，出炉	勾選完成，吐司出爐	Check it off	チェックして焼き上がり
+doneBody	每做完一个准备项就勾掉一项。三项都完成后，标记野餐订单完成，看到吐司出炉。	每做完一項準備就打勾。三項都完成後，將野餐訂單標記為完成，看看吐司出爐。	Check off each step as you finish it. Once all three are done, mark picnic prep complete and watch your toast pop up.	準備がひとつ終わるたびにチェック。三つとも終えたら、ピクニックの準備を完了にして、トーストの焼き上がりを見届けましょう。
+noScript	也可在项目仓库查看完整界面截图。	也可在專案儲存庫查看完整介面截圖。	See more app screenshots on GitHub.	GitHub でもアプリの画面を確認できます。
+boardAlt	周末野餐的准备清单，三个子订单中已有两项完成	週末野餐的準備清單，三個子訂單已有兩項完成	Picnic prep board with two of three subtasks checked off	ピクニック準備のボード。三つのサブタスクのうち二つが完了しています
+planAlt	买水果、准备野餐和读书安排在不同时段	買水果、準備野餐和閱讀各有時段	Buying fruit, preparing for the picnic, and reading are scheduled at different times	果物の買い物、ピクニックの準備、読書が別々の時間帯に入っています
+doneAlt	三项野餐准备全部勾选，界面显示吐司出炉	三項野餐準備都已勾選，畫面顯示吐司出爐	All three picnic prep steps are checked off and a toast celebration is visible	三つの準備にチェックが付き、トーストの焼き上がりが表示されています
+boardCaption	周末野餐示例 · 看板	週末野餐範例 · 看板（簡中介面）	Weekend picnic · Board (Chinese UI)	週末のピクニック · ボード（中国語の画面）
+planCaption	周末野餐示例 · 日历	週末野餐範例 · 日曆（簡中介面）	Weekend picnic · Calendar (Chinese UI)	週末のピクニック · カレンダー（中国語の画面）
+doneCaption	周末野餐示例 · 出炉	週末野餐範例 · 出爐（簡中介面）	Weekend picnic · Done (Chinese UI)	週末のピクニック · 焼き上がり（中国語の画面）
+rhythm1	按自己的精力，	依自己的精力，	Plan around	集中できる時間に、
+rhythm2	安排一天。	安排一天。	your energy.	大切なことを。
+rhythmBody	有些事适合专注的时候做，有些事留到轻松一点的时段。用炉温标出一天的节奏，吐司日历会结合订单的耗时和精力需求推荐时段。	有些事需要專注，有些事可以留到輕鬆的時段。用爐溫標出一天的節奏，吐司日曆會根據訂單的耗時和精力需求建議時段。	Mark when you can focus and when you need an easier pace. Toast Calendar uses your oven heat, the task length, and the energy it needs to suggest a time slot.	集中しやすい時間と余裕を持ちたい時間を、オーブンの温度で設定します。所要時間と必要な集中力に合わせて、おすすめの時間帯を確認できます。
+heat	一天的炉温示例	一天的爐溫範例	Example energy schedule	一日の温度設定の例
+focus	专注	專注	Focus	集中
+light	轻量	輕量	Light work	軽い作業
+rest	休息	休息	Rest	休憩
+repeat	常做的事，交给重复和提醒	常做的事，交給重複與提醒	Repeat tasks and set reminders	繰り返しとリマインダー
+repeatBody	按日、周、月、年重复，也可自定义间隔。给截止日期或结束时间加多条提醒，到点就知道接下来做什么。	可按天、週、月、年重複，也可自訂間隔。為截止日期或結束時間加上多個提醒，下一步就不容易忘記。	Repeat daily, weekly, monthly, yearly, or on a custom schedule. Add multiple reminders for a deadline or end time.	毎日・毎週・毎月・毎年、または指定した間隔で繰り返せます。締め切りや終了時刻には、リマインダーを複数設定できます。
+privacy1	计划留在	計畫留在	Keep plans on	予定は、
+privacy2	自己的设备上。	自己的裝置上。	your device.	自分の端末に。
+privacyBody	日常使用无需账号，订单保存在设备上。敏感待办可放进独立加密的私密空间，换机时可以导出和导入备份。	日常使用無需帳號，訂單保存在裝置上。私密待辦可放進獨立加密的私密空間，換機時可匯出及匯入備份。	Everyday use requires no account. Tasks stay on your device. Keep sensitive tasks in a separate encrypted private space and export a backup when you switch phones.	普段の利用にアカウントは不要です。タスクは端末に保存され、見られたくないタスクは暗号化された別のスペースに保管できます。機種変更にはバックアップを使えます。
+ai	需要拆分大任务时，也可以自行连接 AI 服务，挑选要加入的子订单建议。	想拆解大型任務時，可自行連接 AI 服務，選擇要加入的子訂單建議。	For help breaking down a big task, connect an AI service of your choice and select the suggested subtasks you want to add.	大きなタスクを分けたいときは、自分で選んだ AI サービスに接続し、追加したいサブタスクの候補を選べます。
+source	在 GitHub 查看源码	在 GitHub 查看原始碼	View source on GitHub	GitHub でソースを見る
+download1	今天就记下	今天就記下	Capture your	最初のタスクを
+download2	第一张吐司。	第一張吐司。	first task.	書き留めよう。
+downloadBody	下载已签名的 Android 安装包，打开后跟着四步引导试一试。	下載已簽署的 Android 安裝包，開啟後跟著四步引導試用。	Download the signed Android installer, then follow the four-step guide to get started.	署名済みの Android インストーラーをダウンロードし、四つのステップで使い方を試しましょう。
+notes	版本说明	版本說明	Release notes	リリースノート
+faq	下载常见问题	下載常見問題	Download FAQ	ダウンロードに関するよくある質問
+install	如何安装 APK？	如何安裝 APK？	How do I install the APK?	APK はどうインストールしますか？
+installBody	在 Android 手机上打开下载的文件并按系统提示安装。系统可能要求允许当前浏览器或文件管理器安装应用。	在 Android 手機開啟下載的檔案，依系統提示安裝。系統可能要求允許瀏覽器或檔案管理員安裝 App。	Open the downloaded file on your Android phone and follow the prompts. You may need to allow your browser or file manager to install apps.	Android 端末でダウンロードしたファイルを開き、画面の指示に従ってください。ブラウザやファイル管理アプリからのインストールを許可するよう求められる場合があります。
+upgrade	已有旧版本，怎么升级？	已有舊版本，怎麼升級？	How do I update an older version?	以前のバージョンから更新できますか？
+upgradeBody	使用同一签名的安装包可以覆盖安装。换机时先在旧设备从「更多 → 设置 → 导出与导入」导出备份，再到新设备导入。	使用相同簽章的安裝包可直接更新。換機前請在舊裝置從「更多選項 → 設置 → 匯出與匯入」匯出備份，再在新裝置匯入。	Install an APK with the same signature to update in place. If you’re switching phones, use More → Settings → Export and import to export a backup, then import it on the new device.	同じ署名の APK なら上書きで更新できます。機種変更時は旧端末の「その他のオプション → 設定 → エクスポートとインポート」でバックアップを保存し、新しい端末でインポートしてください。
+reminders	收不到提醒怎么办？	收不到提醒怎麼辦？	What if a reminder doesn’t arrive?	リマインダーが届かないときは？
+remindersBody	打开「更多 → 设置 → 提醒与通知」，检查通知和准时提醒设置，然后发送一条测试通知。	開啟「更多選項 → 設置 → 提醒與通知」，檢查通知和準時提醒設定，再傳送測試通知。	Open More → Settings → Reminders and notifications. Check notification and exact reminder settings, then send a test notification.	「その他のオプション → 設定 → リマインダーと通知」で通知と指定時刻の設定を確認し、テスト通知を送信してください。
+footerNav	页脚导航	頁尾導覽	Footer navigation	フッターナビゲーション
+language	网站语言	網站語言	Site language	サイトの言語
