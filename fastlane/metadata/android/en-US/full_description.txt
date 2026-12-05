@@ -1,0 +1,7 @@
+Toast Calendar is a local-first task planner for Android. Capture a task in the inbox, plan when to work on it in the calendar, and track progress on the board.
+
+• See your plan by day, week, month or year. Schedule tasks across several days, set deadlines and add reminders.
+• Break work into subtasks, reorder them by dragging, and see what is left on the board.
+• Set recurring tasks and a daily reminder to review today and plan tomorrow.
+• Keep personal tasks in a separate, encrypted private space. Use JSON backups to transfer data between devices.
+• Optionally connect an AI provider with your own API key to suggest subtasks. When you request suggestions, the app sends relevant task details to your configured provider. Planning, reminders and backups work offline.

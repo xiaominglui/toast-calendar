@@ -1,0 +1,1 @@
+Improves onboarding and clarifies how toast, baking and finished toast represent tasks, work in progress and completed tasks.
